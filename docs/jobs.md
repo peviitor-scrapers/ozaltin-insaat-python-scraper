@@ -13,9 +13,11 @@
 
 ### MANAGER
 
-- **URL**: [https://www.jobstogo.ro/loc-de-munca-anofm/manager/c7378a6a-ab38-4eeb-a53a-ede82bedc083](https://www.jobstogo.ro/loc-de-munca-anofm/manager/c7378a6a-ab38-4eeb-a53a-ede82bedc083)
+- **URL**: [https://mediere.anofm.ro/app/module/mediere/job/3472052](https://mediere.anofm.ro/app/module/mediere/job/3472052)
 - **Location**: BUCURESTI SECTORUL 1
+- **Work Mode**: on-site
+- **Tags**: constructii-instalatii, pclm, cu-norma-intreaga, cu-durata-nedeterminata, sediu, universitar-invatamant-superior, avansat-intre-5-si-7-ani
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-16T01:52:32Z_
+_Generated at 2026-12-16T16:40:13Z_
