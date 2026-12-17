@@ -7,9 +7,9 @@
 | CIF | 45642795 |
 | Brand | Ozaltin Insaat |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-12-16 |
+| LastScraped | 2026-12-17 |
 
-## Jobs (1)
+## Jobs (3)
 
 ### MANAGER
 
@@ -19,5 +19,17 @@
 - **Tags**: constructii-instalatii, pclm, cu-norma-intreaga, cu-durata-nedeterminata, sediu, universitar-invatamant-superior, avansat-intre-5-si-7-ani
 - **Status**: scraped
 
+### Manager
+
+- **URL**: [https://www.jobrapid.ro/locuri-de-munca/manager-in-bucuresti-1740481.html](https://www.jobrapid.ro/locuri-de-munca/manager-in-bucuresti-1740481.html)
+- **Location**: București
+- **Status**: scraped
+
+### Manager
+
+- **URL**: [https://jobica.ro/job/manager-bucuresti-sectorul-anofm-3472052](https://jobica.ro/job/manager-bucuresti-sectorul-anofm-3472052)
+- **Location**: Bucuresti Sectorul 1
+- **Status**: scraped
+
 ---
-_Generated at 2026-12-16T16:40:13Z_
+_Generated at 2026-12-17T12:19:39Z_
