@@ -7,7 +7,7 @@
 | CIF | 45642795 |
 | Brand | Ozaltin Insaat |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-12-21 |
+| LastScraped | 2026-12-22 |
 
 ## Jobs (3)
 
@@ -32,4 +32,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-21T14:09:36Z_
+_Generated at 2026-12-22T13:26:50Z_
