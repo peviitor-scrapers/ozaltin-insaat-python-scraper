@@ -7,9 +7,9 @@
 | CIF | 45642795 |
 | Brand | Ozaltin Insaat |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-12-25 |
+| LastScraped | 2026-12-26 |
 
-## Jobs (3)
+## Jobs (2)
 
 ### MANAGER
 
@@ -25,11 +25,5 @@
 - **Location**: BUCURESTI
 - **Status**: scraped
 
-### Manager
-
-- **URL**: [https://jobica.ro/job/manager-bucuresti-sectorul-anofm-3472052](https://jobica.ro/job/manager-bucuresti-sectorul-anofm-3472052)
-- **Location**: Bucuresti Sectorul 1
-- **Status**: scraped
-
 ---
-_Generated at 2026-12-25T13:00:21Z_
+_Generated at 2026-12-26T12:23:45Z_
